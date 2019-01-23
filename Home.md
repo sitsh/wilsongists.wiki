@@ -2,7 +2,9 @@ Welcome to the wilsongists wiki!
 
 # 路由 固件 相关 wiki 记录
 
-[![32eb84f36cb1220a19d69eb731d158c5.md.png](https://i.jpg.dog/img/32eb84f36cb1220a19d69eb731d158c5.md.png)](https://jpg.dog/i/N8jNn)
+![固件路线图](https://i.jpg.dog/img/32eb84f36cb1220a19d69eb731d158c5.png)
+
+
 
 
 ##  淘宝店家 刷机固件
